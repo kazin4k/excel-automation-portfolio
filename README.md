@@ -1,6 +1,6 @@
 # Excel Automation Portfolio
 
-Шесть демонстрационных проектов по автоматизации документов, таблиц и обработки данных на Python и Google Apps Script. Все исходные данные в примерах вымышлены. Это работы для портфолио, а не реальные коммерческие заказы.
+Восемь демонстрационных проектов по автоматизации документов, таблиц и обработки данных на Python и Google Apps Script. Все исходные данные в примерах вымышлены. Это работы для портфолио, а не реальные коммерческие заказы.
 
 ## 1. Сверка прайс-листов
 [Описание и инструкция](price-compare/README.md) · [Пример отчёта](price-compare/report.xlsx) · [Исходный код](price-compare/compare_prices.py)
@@ -44,14 +44,28 @@
 
 ![Демо автоматического отчёта](google-sheets-apps-script/portfolio_gas_demo.jpg)
 
+## 7. Конвертация JSON, XML и CSV в Excel
+[Описание и инструкция](data-format-converter/README.md) · [Исходный код](data-format-converter/converter.py) · [JSON](data-format-converter/inventory.json) · [XML](data-format-converter/contacts.xml) · [CSV](data-format-converter/stock.csv) · [Три выходных XLSX](data-format-converter/output/)
+
+Преобразование трёх отдельных файлов с условными данными в Excel: 5, 4 и 4 записи соответственно. Текстовые идентификаторы сохраняют ведущие нули, значения не превращаются в формулы. Семь автоматических тестов и повторный запуск трёх конвертаций на Python 3.12 в Linux прошли успешно; Windows не проверялась.
+
+![Демо конвертации форматов](data-format-converter/portfolio.jpg)
+
+## 8. Пакетное переименование и сортировка файлов
+[Описание и инструкция](file-sorter/README.md) · [Исходный код](file-sorter/sort_files.py) · [Исходные файлы](file-sorter/demo_input/) · [Выходные файлы](file-sorter/demo_output/) · [Предпросмотр](file-sorter/preview.csv) · [Результат](file-sorter/result.csv)
+
+Утилита создаёт копии в новой папке: 7 учебных файлов распределены по четырём категориям, оригиналы не изменены. Пройдены семь тестов; содержимое каждой копии сверено по SHA-256. Проверялось на Python 3.12 в Linux, запуск в Windows не проверялся.
+
+![Демо сортировки файлов](file-sorter/portfolio_files_demo.jpg)
+
 ## Запуск и проверка
-Для Python-проектов зависимости и точные команды указаны в README каждой папки. Например, для первых двух проектов и парсеров:
+Для Python-проектов зависимости и точные команды указаны в README каждой папки. Например, для первых двух проектов, парсеров и конвертера:
 
 ```bash
 python -m pip install -r requirements.txt
 python -m unittest -v
 ```
 
-Для Word-проекта — `python verify.py`; для Apps Script — `node --test test.js` (локальная имитация Google SpreadsheetApp). Подробности и ограничения смотрите в инструкции.
+Для сортировщика не нужны сторонние зависимости: `python -m unittest -v test_sort_files.py`. Для Word-проекта — `python verify.py`; для Apps Script — `node --test test.js` (локальная имитация Google SpreadsheetApp). Подробности и ограничения смотрите в инструкции.
 
 Проекты разработаны с помощью ИИ и проверены автоматическими тестами. Для коммерческих задач структура входных данных и правила обработки согласуются до работы.

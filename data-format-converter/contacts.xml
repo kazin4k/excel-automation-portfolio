@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <record><id>00001</id><name>Настольная лампа</name><category>Освещение</category><stock>12</stock></record>
+  <record><id>00002</id><name>USB-концентратор</name><category>Аксессуары</category><stock>7</stock></record>
+  <record><id>00003</id><name>Коврик для мыши</name><category>Аксессуары</category><stock>24</stock></record>
+  <record><id>00004</id><name>Органайзер</name><category>Канцелярия</category><stock>0</stock></record>
+</catalog>
